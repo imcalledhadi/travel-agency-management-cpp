@@ -25,12 +25,12 @@ g++ -std=c++17 -O2 main.cpp -o travel_agency
 
 ## 📂 Repository Contents
 
-- `main.cpp` — Complete C++ OOP source code
-- `docs/Project Proposal.pdf` — Initial system proposal
-- `docs/Travel_Agency_Management_System.pdf` — Project presentation & flowchart
-- `docs/output_1.png`, `docs/output_2.png` — Console execution screenshots
+- `main.cpp` - Complete C++ OOP source code
+- `docs/Project Proposal.pdf` - Initial system proposal
+- `docs/Travel_Agency_Management_System.pdf` - Project presentation & flowchart
+- `docs/output_1.png`, `docs/output_2.png` - Console execution screenshots
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Affan** (`FA23-BCE-057`)
