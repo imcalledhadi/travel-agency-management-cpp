@@ -16,6 +16,8 @@ A console-based **Travel Agency & Cab Booking Management System** written in **C
 
 ## 🚀 Build & Run
 
+- **Language Standard:** **C++17** (`g++` / MinGW / Clang)
+
 ```bash
 g++ -std=c++17 -O2 main.cpp -o travel_agency
 ./travel_agency
